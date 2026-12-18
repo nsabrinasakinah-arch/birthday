@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Hazim ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- MUSIC -->
+    <audio id="bgMusic" loop>
+        <source src="birthday-song.mp3" type="audio/mpeg">
+    </audio>
+
+    <button class="music-btn" id="musicBtn" onclick="toggleMusic()">
+        ♫ Music Off
+    </button>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="logo">H ♡</div>
+        <div class="nav-text">A LITTLE WEBSITE FOR YOU</div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <p class="small-title">A SPECIAL DAY FOR A SPECIAL PERSON</p>
+
+        <h1>Happy Birthday,<br>
+            <span>Ahmad Hazim.</span>
+        </h1>
+
+        <p class="hero-description">
+            Today is all about you. A little corner of the internet
+            made with lots of love, just for you.
+        </p>
+
+        <a href="#about" class="main-btn">OPEN YOUR GIFT ♡</a>
+
+        <div class="hero-photo">
+            <img src="images/b.jpeg" alt="Ahmad Hazim">
+        </div>
+
+        <p class="photo-caption">THE BOY OF THE DAY ♡</p>
+
+        <div class="scroll-text">SCROLL TO EXPLORE ↓</div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about" id="about">
+
+        <p class="section-number">01 — THE BIRTHDAY BOY</p>
+
+        <h2>Someone very<br>
+            <i>special to me.</i>
+        </h2>
+
+        <div class="about-content">
+
+            <div class="about-photo">
+                <img src="images/us.jpeg" alt="Ahmad Hazim's picture">
+            </div>
+
+            <div class="about-text">
+                <p class="quote">"Some people make ordinary days feel extraordinary."</p>
+
+                <p>
+                    Happy birthday to my favourite person,
+                    Hazim. I hope you know how special you are
+                    and how much happiness you bring into my life.
+                </p>
+
+                <p>
+                    This little website is just a small way
+                    of showing you how much you mean to me.
+                </p>
+
+                <span class="signature">With love, ♡</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PHOTO GALLERY -->
+    <section class="memories" id="memories">
+
+        <p class="section-number">02 — LITTLE MEMORIES</p>
+
+        <h2>My favourite <i>views.</i></h2>
+
+        <p class="gallery-description">
+            A few pictures of someone who makes my world a little brighter.
+        </p>
+
+        <div class="gallery">
+
+            <div class="gallery-item">
+                <img src="images/j.jpeg" alt="Memory 1">
+                <p>MY FAVOURITE ♡</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/a.jpeg" alt="Memory 2">
+                <p>THAT SMILE.</p>
+            </div>
+
+            <div class="gallery-item">
+                <img src="images/s.jpeg" alt="Memory 3">
+                <p>ALWAYS YOU.</p>
+            </div>
+
+        </div>
+
+        <p class="gallery-bottom">Every picture has a little story.</p>
+
+    </section>
+
+
+    <!-- LOVE LETTER -->
+    <section class="letter-section" id="letter">
+
+        <p class="section-number">03 — SOMETHING FROM MY HEART</p>
+
+        <h2>A letter <i>for you.</i></h2>
+
+        <p class="letter-intro">
+            I have something I want you to read...
+        </p>
+
+        <div class="envelope" onclick="openLetter()">
+            <div class="envelope-icon">💌</div>
+            <p>OPEN ME</p>
+            <span>Click to read your letter</span>
+        </div>
+
+        <div class="letter-content" id="letterContent">
+
+            <div class="letter-paper">
+
+                <p class="letter-date">A LITTLE NOTE FOR HAZIM</p>
+
+                <h3>Dear Hazim, ♡</h3>
+
+                <p>
+                    First of all, happy birthday, sayang!
+                </p>
+
+                <p>
+                    I just want to say how grateful I am to have
+                    you in my life. Thank you for being you,
+                    for the little things you do, and for all the
+                    moments that make me smile.
+                </p>
+
+                <p>
+                    On your special day, I wish you endless
+                    happiness, good health, success and everything
+                    your heart has been wishing for.
+                </p>
+
+                <p>
+                    May this new chapter bring you beautiful
+                    opportunities and wonderful memories.
+                    Never stop being the person you are.
+                </p>
+
+                <p>
+                    I hope you always remember that someone
+                    is cheering for you, supporting you and
+                    wishing the very best for you.
+                </p>
+
+                <p>
+                    I love you. Happy birthday once again! ♡
+                </p>
+
+                <p class="letter-sign">
+                    Forever with love,<br>
+                    Yours ♡
+                </p>
+
+                <button class="close-btn" onclick="closeLetter(event)">
+                    CLOSE LETTER
+                </button>
+
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- BIRTHDAY SURPRISE -->
+    <section class="surprise" id="surprise">
+
+        <p class="section-number">04 — ONE LAST THING</p>
+
+        <h2>Make a <i>wish.</i></h2>
+
+        <p>
+            Before you leave, I have one little surprise for you.
+        </p>
+
+        <button class="surprise-btn" onclick="showSurprise()">
+            CLICK FOR YOUR SURPRISE ♡
+        </button>
+
+        <div id="surpriseMessage" class="surprise-message">
+
+            <div class="big-heart">♥</div>
+
+            <h3>YOU ARE LOVED, HAZIM.</h3>
+
+            <p>
+                No matter how many birthdays pass,
+                I hope I get to celebrate many more with you.
+                Here's to more laughter, more memories
+                and more beautiful days together.
+            </p>
+
+            <p class="final-love">Happy Birthday, baby ♡</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>MADE WITH LOVE, JUST FOR MY BABY ♡</p>
+        <p class="footer-small">XOXO Ur Partner, Sabrina.</p>
+        <p>© 25.12.2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
